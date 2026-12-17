@@ -30,6 +30,7 @@ let images = [
     'imagenes/imagen30.png',
     'imagenes/imagen31.png',
     'imagenes/imagen31.png'
+    'imagenes/imagen32.png'
  ];
 
 let currentIndex = 0;
